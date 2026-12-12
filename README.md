@@ -1,5 +1,9 @@
 # Lentera Labirin
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/4carakter/best-maze-game-20261212-v3/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/4carakter/best-maze-game-20261212-v3/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
 A lantern-lit maze game for the browser. Five night mazes, one lantern:
 gather the **3 crystals** hidden in each maze to unseal the gate, grab the
 coins, and keep your 3 hearts away from the thorns and the wandering wisps.
